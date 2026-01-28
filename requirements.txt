@@ -1,0 +1,6 @@
+mlx
+mlx-lm
+mlx-whisper
+streamlit
+numpy
+soundfile
