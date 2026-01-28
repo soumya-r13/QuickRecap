@@ -23,12 +23,6 @@ Unlike standard wrappers, QuickRecap analyzes input density before inference:
 * **Standard Meetings:** Executive Summary + Key Takeaways.
 * **Long Reports (>30 min):** Structured "Meeting Minutes" with Action Items & Decisions.
 
-> Benchmarks (M-Series)
-| Metric | QuickRecap | Cloud API Approach |
-| :--- | :--- | :--- |
-| **Data Privacy** | 100% Local | Vulnerable in transit |
-| **Inference Cost** | $0.00 | ~$0.02 per minute |
-| **Context Logic** | Dynamic (Adaptive) | Static (One-size-fits-all) |
 
 > To Run, clone the repo:
    ```bash
