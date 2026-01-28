@@ -30,8 +30,7 @@ Unlike standard wrappers, QuickRecap analyzes input density before inference:
 | **Inference Cost** | $0.00 | ~$0.02 per minute |
 | **Context Logic** | Dynamic (Adaptive) | Static (One-size-fits-all) |
 
-> How to Run
-1. Clone the repo:
+> To Run, clone the repo:
    ```bash
    git clone [https://github.com/YOUR_USERNAME/QuickRecap.git](https://github.com/YOUR_USERNAME/QuickRecap.git)
    cd QuickRecap
