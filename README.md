@@ -1,7 +1,7 @@
 QuickRecap: Adaptive On-Device Meeting Summarizer
 
 A high-performance, privacy-first transcription tool engineered for Apple Silicon.
-**QuickRecap** uses quantization and dynamic context heuristics to transcribe and summarize meetings locally—zero cloud latency, zero data leaks.
+**QuickRecap** uses quantisation and dynamic context heuristics to transcribe and summarize meetings locally—zero cloud latency, zero data leaks.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Chip-Apple%20M1%2F%2FM2%2F%2FM3-white?logo=apple" alt="Apple Silicon">
